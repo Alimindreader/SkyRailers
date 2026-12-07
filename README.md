@@ -172,8 +172,7 @@ SkyRailers/
 
 ## Contributors
 
-- Add your team members' names and GitHub profiles here
+- Umer Saeed
+- Ali Imran
 
 ---
-
-*Made with Java. Thanks for playing, and good luck, DC Sahab!*
